@@ -1,0 +1,30 @@
+#tasks{
+    background-color: #433352;
+    padding: 20px;
+    border-radius: 8px;
+    /* color: #c197e7; */
+}
+button{
+    padding: 10px;
+    background-color: #311152;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: none;
+    border: 0;
+    cursor: pointer;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+h2{
+    color: #fff;
+}
+
+ul{
+    list-style: none !important;
+    padding: 0;
+}

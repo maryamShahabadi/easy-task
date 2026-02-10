@@ -1,0 +1,22 @@
+.actions{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+
+button{
+    padding: 10px;
+    background-color: #694390;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: none;
+    border: 0;
+    cursor: pointer;
+}
+
+article{
+    background: #b79ed0;
+    padding: 8px;
+    border-radius: 4px;
+    margin: 10px 0
+}
