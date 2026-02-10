@@ -56,7 +56,6 @@ This project is based on materials and examples from
 🎓 [Maximilian Schwarzmüller’s Angular - The Complete Guide (2025 Edition)](https://www.udemy.com/course/the-complete-guide-to-angular/)
 
 ## 📄 License
-
 This project is for **educational purposes only** and is **not intended for commercial use**.
 
 
