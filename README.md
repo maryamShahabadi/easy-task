@@ -3,6 +3,8 @@
 This project was created as part of the "Angular - The Complete Guide (2025 Edition)" course by Maximilian Schwarzmüller .
 
 The goal of this project is to explore and apply modern Angular 21 concepts such as standalone components, signals, and feature-based architecture, while building a practical task management app.
+
+# Demo
 🔗 [Live Demo](https://maryamShahabadi.github.io/easy-task/)
 ---
 
